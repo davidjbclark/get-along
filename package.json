@@ -16,7 +16,7 @@
   "devDependencies": {
     "@types/xrm": "^9.0.14",
     "prettier": "^1.18.2",
-    "rollup": "^1.11.3",
+    "rollup": "^2.80.0",
     "rollup-plugin-commonjs": "^9.3.4",
     "rollup-plugin-node-resolve": "^4.2.4",
     "rollup-plugin-typescript": "^1.0.1",
